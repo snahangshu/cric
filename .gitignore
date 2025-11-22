@@ -1,4 +1,0 @@
-.env
-*.json
-!package.json        # keep this un-ignored
-livescore-39746-5dfc0fcbb534.json
